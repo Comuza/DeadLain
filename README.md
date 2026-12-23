@@ -96,26 +96,41 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 
 ## Innovaciones Principales
 
-### 1. Píldora Dinámica Zero-UI
+<table>
+<tr>
+<td width="30%" align="center" valign="middle">
+  <img src="https://tenor.com/es-419/view/girl-anime-gif-13040286437836551158"
+       width="280"
+       alt="Anime Girl ♡"/>
+</td>
+<td width="70%" valign="top">
+
+<h2>Innovaciones Principales</h2>
+
+<h3>01. Píldora Dinámica Zero-UI</h3>
 Toda la barra de navegación se concentra en una elegante cápsula flotante de cristal líquido. Al hacer scroll hacia abajo, el contenido web se expande automáticamente a pantalla completa sin saltos de diseño ni barras negras inferiores.
 
-### 2. Gestión Hexagonal de Pestañas
-Controla tus sesiones a través de una impresionante cuadrícula hexagonal con estilo *glassmorphism*, transiciones aceleradas por hardware, modo de pantalla dividida multitarea y suspensión automática de pestañas inactivas.
+<h3>02. Gestión Hexagonal de Pestañas</h3>
+Controla tus sesiones a través de una impresionante cuadrícula hexagonal con estilo <i>glassmorphism</i>, transiciones aceleradas por hardware, modo de pantalla dividida multitarea y suspensión automática de pestañas inactivas.
 
-### 3. Privacidad Absoluta
+<h3>03. Privacidad Absoluta</h3>
 Cada ping en segundo plano, cada resolvedor DNS predictivo, cada registro analítico y cada módulo de reporte de errores ha sido eliminado permanentemente del código fuente. Tu navegación permanece 100% privada y local.
 
-### 4. Filtro Kori (Motor Anti-Publicidad *Zero-Allocation*)
-Pensado especialmente para portales de streaming y anime, **Kori** (`TrackerBlocker`) elimina *popunders*, redirecciones y scripts maliciosos al instante sin romper los reproductores de video. A diferencia de los bloqueadores tradicionales, está construido en Kotlin sobre una **tabla hash abierta con sondeo lineal (*open-addressing*)** que opera en microsegundos sin activar el *Garbage Collector* (GC):
+<h3>04. Filtro Kori (Motor Anti-Publicidad Zero-Allocation)</h3>
+Pensado especialmente para portales de streaming y anime, <b>Kori</b> (<code>TrackerBlocker</code>) elimina <i>popunders</i>, redirecciones y scripts maliciosos al instante sin romper los reproductores de video.
 
-* **Cero asignaciones en RAM (*Zero-Allocation*):** Evita métodos costosos como `substring()`, `split()` o `replace()`, evaluando las URLs mediante punteros de índice (`start` y `end`) sin instanciar nuevos objetos `String`.
-* **Hashing polinómico directo (`hashRange`):** Calcula el hash matemático (`31 * h + char`) leyendo el rango de caracteres del dominio para ubicar su dirección en memoria al instante.
-* **Resolución inteligente de sufijos (`containsSuffix`):** Recorre los puntos del dominio (`https://ejemplo.com` ➔ `ejemplo.com`) para interceptar rastreadores y subdominios publicitarios al vuelo antes de que lleguen a renderizarse.
+<ul>
+<li><b>Cero asignaciones en RAM:</b> Evita substring(), split() y replace(), evaluando URLs mediante índices start y end.</li>
+<li><b>Hashing polinómico directo:</b> Calcula el hash matemático (31 * h + char) directamente sobre el dominio.</li>
+<li><b>Resolución inteligente de sufijos:</b> Intercepta rastreadores y subdominios publicitarios antes de renderizarse.</li>
+</ul>
 
-### 5. Control Estricto de Memoria (Máx. 2–3 WebViews Activas)
-En lugar de permitir que las pestañas en segundo plano devoren gigabytes de RAM, DeadLain limita las instancias activas del motor web a un máximo de 2 o 3 sesiones simultáneas, congelando el resto para garantizar que la huella en memoria se mantenga siempre alrededor de los ~180 MB.
+<h3>05. Control Estricto de Memoria (Máx. 2–3 WebViews Activas)</h3>
+DeadLain limita las instancias activas del motor web a un máximo de 2 o 3 sesiones simultáneas, congelando el resto para garantizar una huella de memoria reducida, con un objetivo aproximado de ~180 MB.
 
-
+</td>
+</tr>
+</table>
 
 ---
 
@@ -123,7 +138,7 @@ En lugar de permitir que las pestañas en segundo plano devoren gigabytes de RAM
 
 <img src="https://media3.giphy.com/media/j0SAkJD6RchKE/giphy.gif" width="380" alt="Anime Neko Ocean GIF"/>
 
-### *Optimizado con precisión milimétrica para ofrecer la máxima velocidad y fluidez absoluta.*
+### *Optimizado con las patas más santas de las mantas ☆*
 
 </div>
 
