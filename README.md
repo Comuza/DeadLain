@@ -5,11 +5,6 @@
 
 <img src="https://media3.giphy.com/media/JDeE5kYMFtAs0/giphy.gif" width="380" alt="Anime Neko Girl GIF"/>
 
-[![Versión](https://img.shields.io/badge/Versión-v1.0.1--stable-7A1E3C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Comuza/DeadLain)
-[![Motor](https://img.shields.io/badge/Motor-Kotlin%20%2b%20XML%20Nativo-0f9b8e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/Comuza/DeadLain)
-[![Privacidad](https://img.shields.io/badge/Telemetría-100%25%20Cero%20Rastreo-24292f?style=for-the-badge&logo=tor-browser&logoColor=white)](https://github.com/Comuza/DeadLain)
-[![Licencia](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](https://github.com/Comuza/DeadLain)
-
 </div>
 
 ---
