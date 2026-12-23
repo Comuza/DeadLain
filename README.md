@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://tenor.com/view/nagisa-furukawa-clannad-kyoani-key-kyoto-animation-gif-17388098395276002758" width="500" alt="Anime Neko Girl GIF"/>
+<p align="center">
+  <img src="URL_DIRECTA_DEL_GIF.gif" width="500" alt="Nagisa Furukawa ♡"/>
+</p>
 
 # DeadLain Browser
 
