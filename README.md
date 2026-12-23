@@ -13,7 +13,17 @@
 
 ## Filosofía y Arquitectura
 
-**DeadLain Browser** está diseñado meticulosamente para quienes exigen velocidad extrema, comodidad absoluta y cero consumo de recursos innecesarios. Construido íntegramente con **Kotlin y vistas XML nativas** (evitando por completo frameworks pesados como Compose), DeadLain redefine la eficiencia en Android.
+*DeadLain Browser* no está aquí para consumir tus recursos, lo unico que se va a devorar el es pequeño mercadito de navegadores. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+
+Diseñado para quienes están hartos de navegadores inflados, procesos innecesarios y toneladas de funciones que jamás pidieron. DeadLain apuesta por una filosofía tan simple como la razón por la cual ella de abandono...
+
+La filosofia va sobre el máximo rendimiento, mínima carga y una experiencia absurdamente ligera pero ligera.
+
+Construido íntegramente con Kotlin + Android Native Views (XML), sin depender de frameworks pesados como Jetpack Compose. todo esta hecho para que sea rápido, fluido y naturale.
+
+Just pure performance. ♡
+
+୨୧ DeadLain isn't just another browser ୨୧ 
 
 ```
        [ Gestor Táctil ]
