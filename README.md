@@ -38,14 +38,16 @@
 
 ## Matriz de Rendimiento: DeadLain vs. Competencia
 
-| Métrica / Característica | DeadLain Browser | Brave Mobile | Opera GX Mobile | Google Chrome |
-| :--- | :---: | :---: | :---: | :---: |
-| **Consumo de RAM en Reposo** | **~180 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB |
-| **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinamico | Dinamico | Dinamico |
-| **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta |
-| **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado |
-| **Fluidez de Interfaz** | **Zero-UI / 60 FPS** | Interfaz Chromium Personalizada | Interfaz Chromium Personalizada | Interfaz Chromium Completa|
-| **Velocidad de Arranque en Frío**| **~250 – 350 ms** | ~550ms | ~700ms | ~700ms |
+
+| Métrica / Característica | DeadLain Browser | Brave Mobile | Opera GX Mobile | Google Chrome | Diferencia y Ganancia Real |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Consumo de RAM en Reposo** | **~180 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB | **-80 a -150 MB** *(~31% – 45% menos RAM)* |
+| **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinámico | Dinámico | Dinámico | **Control estricto** *(Evita saturación en 2do plano)* |
+| **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta | **-100% rastreo** *(Cero conexiones externas)* |
+| **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado | **Cero latencia** *(Sin sobrecarga de listas pesadas)* |
+| **Fluidez de Interfaz** | **Zero-UI / 60 FPS** | Interfaz Chromium Personalizada | Interfaz Chromium Personalizada | Interfaz Chromium Completa | **Cero bloatware** *(UI nativa ligera sin capas extra)* |
+| **Velocidad de Arranque en Frío**| **~250 – 350 ms** | ~550ms | ~700ms | ~700ms | **-250 a -400 ms** *(~45% – 57% más rápido)* |
+
 
 ---
 
