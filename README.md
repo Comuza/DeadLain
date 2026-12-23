@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/8U7vXUn3RcYAAAAd/nagisa-furukawa-clannad.gif" width="500" alt="Nagisa Furukawa ♡"/>
+  <img src="https://media1.tenor.com/m/8U7vXUn3RcYAAAAd/nagisa-furukawa-clannad.gif" width="300" alt="Nagisa Furukawa ♡"/>
 </p>
 
 # DeadLain Browser
@@ -30,7 +30,11 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 
 *୨୧ DeadLain isn't just another browser ୨୧ *
 
-```
+<table>
+<tr>
+<td valign="middle">
+
+<pre>
        [ Gestor Táctil ]
               │
               ▼
@@ -49,7 +53,16 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
    ┌─────────────────────┐
    │ Bloqueador de Ads   │ ──► Tabla Hash Abierta de Cero Latencia (Jkanime/Popunders)
    └─────────────────────┘
-```
+</pre>
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://media1.tenor.com/m/8U7vXUn3RcYAAAAd/nagisa-furukawa-clannad.gif" width="300" alt="Nagisa Furukawa ♡"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
