@@ -79,6 +79,17 @@ Cada ping en segundo plano, cada resolvedor DNS predictivo, cada registro analí
 ### 4. Motor Kori (Anti-Publicidad)
 Pensado especialmente para portales de streaming y anime, DeadLain incorpora un bloqueador basado en tablas hash de acceso directo que elimina popunders, redirecciones y scripts maliciosos al instante, sin romper los reproductores de video ni los assets locales.
 
+### 5. Filtro Kori (Motor *Zero-Allocation* en Kotlin)
+
+A diferencia de los bloqueadores convencionales que saturan la memoria creando miles de objetos temporales, **Kori** (`TrackerBlocker`) está construido sobre una **tabla hash abierta con sondeo lineal (*open-addressing hash table*)** diseñada para operar en microsegundos sin activar el *Garbage Collector* (GC):
+
+Lo mejor que ofrece el motor kari es: 
+
+* **Cero asignaciones en RAM (*Zero-Allocation*):** Evita por completo métodos costosos como `substring()`, `split()` o `replace()`. Evalúa las URLs directamente sobre la cadena original mediante punteros de índice (`start` y `end`), sin instanciar un solo `String` nuevo por petición.
+* **Hashing polinómico directo (`hashRange`):** Calcula el hash matemático (`31 * h + char`) leyendo directamente el rango de caracteres del dominio para obtener su dirección en memoria al instante.
+* **Resolución inteligente de sufijos (`containsSuffix`):** Recorre los puntos del dominio de izquierda a derecha (`https://ejemplo.com` ➔ `ejemplo.com`) para interceptar subdominios de rastreo y *popunders* al vuelo antes de que lleguen a renderizarse.
+
+
 ---
 
 <div align="center">
