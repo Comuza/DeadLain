@@ -40,12 +40,12 @@
 
 | Métrica / Característica | DeadLain Browser | Brave Mobile | Opera GX Mobile | Google Chrome |
 | :--- | :---: | :---: | :---: | :---: |
-| **Consumo de RAM en Reposo** | **~110 MB** | ~350 MB | ~480 MB | ~520 MB |
-| **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Ilimitado | Ilimitado | Ilimitado |
-| **Telemetría y Rastreadores** | **0% (Purgado total)** | Recompensas / VPN | Analíticas y Noticias | Sincronización y Google |
-| **Bloqueo de Anuncios y Popunders**| **Filtro Hash Instantáneo** | Escudos de Brave | Bloqueo Básico | Safe Browsing Estándar |
+| **Consumo de RAM en Reposo** | **~110 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB |
+| **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinamico | Dinamico | Dinamico |
+| **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta |
+| **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado |
 | **Fluidez de Interfaz** | **Zero-UI / 60 FPS** | Motor Pesado | Capa Gaming Adicional | Interfaz Chromium Completa|
-| **Velocidad de Arranque en Frío**| **Instantáneo (~90ms)** | ~450ms | ~600ms | ~700ms |
+| **Velocidad de Arranque en Frío**| **Instantáneo (~90ms)** | ~550ms | ~700ms | ~700ms |
 
 ---
 
