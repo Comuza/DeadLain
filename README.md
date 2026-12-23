@@ -31,31 +31,61 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 <td valign="middle">
 
 <pre>
-      [ URL / Solicitud Web ]
-                 │
-                 ▼
-   ┌───────────────────────────┐
-   │  Normalizador de Host     │ ──► Pasa a minúsculas sin crear textos temporales
-   └───────────────────────────┘
-                 │
-        (Cálculo Polinómico)
-                 ▼
-   ┌───────────────────────────┐
-   │    Función hashRange()    │ ──► Convierte el dominio en un código numérico exacto
-   └───────────────────────────┘
-                 │
-        (Sondeo Lineal O(1))
-                 ▼
-   ┌───────────────────────────┐
-   │  Búsqueda en Tabla Hash   │ ──► Salta directo a la casilla de memoria de la RAM
-   └───────────────────────────┘
-                 │
-          (¿Coincide?)
-        ┌─┴──────────────────────────┐
-        ▼                            ▼
-  [ Bloqueado ]                [ Permitido ]
-  Retorna respuesta            Continúa la carga
-  vacía instantánea            normal de la página
+                    ╔══════════════════════════════════════╗
+                    ║          DEADLAIN BROWSER             ║
+                    ║       SYSTEM ARCHITECTURE ୨୧          ║
+                    ╚══════════════════════════════════════╝
+                                      │
+                                      ▼
+        ┌──────────────────────────────────────────────────────┐
+        │  01. VELOCIDAD EXTREMA                          ⚡    │
+        ├──────────────────────────────────────────────────────┤
+        │  Cero telemetría y red limpia                        │
+        │  └─ Eliminación de pings, analíticas y precargas     │
+        │     DNS innecesarias.                                │
+        └──────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌──────────────────────────────────────────────────────┐
+        │  02. BLOQUEO INSTANTÁNEO                        ◈    │
+        ├──────────────────────────────────────────────────────┤
+        │  Cero latencia en anuncios                           │
+        │  └─ Tabla hash abierta y nativa para filtrar dominios│
+        │     sin crear objetos de texto innecesarios en RAM.  │
+        └──────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌──────────────────────────────────────────────────────┐
+        │  03. COMODIDAD GESTUAL                          ✧    │
+        ├──────────────────────────────────────────────────────┤
+        │  Control fluido sin esfuerzo                         │
+        │  └─ Gestos de 2 y 4/5 dedos para cambiar pestañas    │
+        │     y abrir el gestor instantáneamente.              │
+        └──────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌──────────────────────────────────────────────────────┐
+        │  04. GESTIÓN DE MEMORIA                        ♧    │
+        ├──────────────────────────────────────────────────────┤
+        │  Máximo 2-3 WebViews activas                         │
+        │  └─ Hibernación estricta y liberación de caché       │
+        │     ante presión de memoria del sistema.             │
+        └──────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌──────────────────────────────────────────────────────┐
+        │  05. INTERFAZ MÍNIMA                           ♡    │
+        ├──────────────────────────────────────────────────────┤
+        │  Píldora Zero-UI + Gestor Hexagonal                  │
+        │  └─ Vistas nativas Kotlin/XML sin frameworks         │
+        │     pesados ni consumo de batería oculto.            │
+        └──────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+                    ╔══════════════════════════════════════╗
+                    ║    LESS BLOAT. MORE PERFORMANCE.     ║
+                    ║             DEADLAIN ♡              ║
+                    ╚══════════════════════════════════════╝
 </pre>
 
 </td>
