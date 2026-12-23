@@ -13,7 +13,8 @@
 
 ## Filosofía y Arquitectura
 
-*DeadLain Browser* no está aquí para consumir tus recursos, lo unico que se va a devorar el es pequeño mercadito de navegadores. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+*DeadLain Browser* no está aquí para consumir tus recursos, lo unico que se va a devorar el es pequeño mercadito de navegadores.
+ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 Diseñado para quienes están hartos de navegadores inflados, procesos innecesarios y toneladas de funciones que jamás pidieron. DeadLain apuesta por una filosofía tan simple como la razón por la cual ella de abandono...
 
