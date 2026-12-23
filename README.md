@@ -1,9 +1,5 @@
 <div align="center">
 
-<p align="center">
-  <img src="https://media1.tenor.com/m/8U7vXUn3RcYAAAAd/nagisa-furukawa-clannad.gif" width="300" alt="Nagisa Furukawa ♡"/>
-</p>
-
 # DeadLain Browser
 
 ### *El Navegador Android Minimalista, optimizado y controlado por meramente gestos*
