@@ -99,7 +99,7 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="https://tenor.com/es-419/view/girl-anime-gif-13040286437836551158"
+  <img src="https://media3.giphy.com/media/ID/giphy.gif"
        width="280"
        alt="Anime Girl ♡"/>
 </td>
