@@ -3,7 +3,7 @@
 
 # DeadLain Browser
 
-### *El Navegador Android Minimalista, optimizado y de **ZERO** interfaz*
+### *El Navegador Android Minimalista, optimizado y controlado por meramente gestos*
 
 <img src="https://media3.giphy.com/media/JDeE5kYMFtAs0/giphy.gif" width="500" alt="Anime Neko Girl GIF"/>
 
