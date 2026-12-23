@@ -31,24 +31,31 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 <td valign="middle">
 
 <pre>
-       [ Gestor Táctil ]
-              │
-              ▼
-   ┌─────────────────────┐
-   │    Píldora Zero-UI  │ ──► Insets Dinámicos y Renderizado Edge-to-Edge
-   └─────────────────────┘
-              │
-        (Gestos / Tabs)
-              ▼
-   ┌─────────────────────┐
-   │   Gestor Hexagonal  │ ──► Aceleración GPU, Desenfoque RenderEffect (API 31+)
-   └─────────────────────┘
-              │
-     (Máx. 2 WebViews Activas)
-              ▼
-   ┌─────────────────────┐
-   │ Bloqueador de Ads   │ ──► Tabla Hash Abierta de Cero Latencia (Jkanime/Popunders)
-   └─────────────────────┘
+      [ URL / Solicitud Web ]
+                 │
+                 ▼
+   ┌───────────────────────────┐
+   │  Normalizador de Host     │ ──► Pasa a minúsculas sin crear textos temporales
+   └───────────────────────────┘
+                 │
+        (Cálculo Polinómico)
+                 ▼
+   ┌───────────────────────────┐
+   │    Función hashRange()    │ ──► Convierte el dominio en un código numérico exacto
+   └───────────────────────────┘
+                 │
+        (Sondeo Lineal O(1))
+                 ▼
+   ┌───────────────────────────┐
+   │  Búsqueda en Tabla Hash   │ ──► Salta directo a la casilla de memoria de la RAM
+   └───────────────────────────┘
+                 │
+          (¿Coincide?)
+        ┌─┴──────────────────────────┐
+        ▼                            ▼
+  [ Bloqueado ]                [ Permitido ]
+  Retorna respuesta            Continúa la carga
+  vacía instantánea            normal de la página
 </pre>
 
 </td>
