@@ -40,7 +40,7 @@
 
 | Métrica / Característica | DeadLain Browser | Brave Mobile | Opera GX Mobile | Google Chrome |
 | :--- | :---: | :---: | :---: | :---: |
-| **Consumo de RAM en Reposo** | **~110 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB |
+| **Consumo de RAM en Reposo** | **~180 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB |
 | **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinamico | Dinamico | Dinamico |
 | **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta |
 | **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado |
