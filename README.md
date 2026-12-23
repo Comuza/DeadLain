@@ -1,10 +1,9 @@
 <div align="center">
 
-# DeadLain Browser
-### *El Navegador Android Minimalista, Ultraoptimizado y de Cero Interfaz*
-
 <img src="https://media3.giphy.com/media/JDeE5kYMFtAs0/giphy.gif" width="500" alt="Anime Neko Girl GIF"/>
 
+# DeadLain Browser
+### *El Navegador Android Minimalista, Ultraoptimizado y de Cero Interfaz*
 </div>
 
 ---
