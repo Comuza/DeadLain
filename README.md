@@ -98,9 +98,9 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 
 <table>
 <td width="30%" align="center" valign="middle">
-  <img src="https://giphy.com/gifs/dancing-hololive-okayu-NtJERhl3iYZl1kdZGd"
+  <img src="https://media.giphy.com/media/NtJERhl3iYZl1kdZGd/giphy.gif"
        width="280"
-       alt="Anime Girl ♡"/>
+       alt="Okayu Dancing ♡"/>
 </td>
 <td width="70%" valign="top">
 
