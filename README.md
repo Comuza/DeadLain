@@ -97,9 +97,8 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 ## Innovaciones Principales
 
 <table>
-<tr>
 <td width="30%" align="center" valign="middle">
-  <img src="https://giphy.com/gifs/neko-w8GeuRSQcIk7u"
+  <img src="https://media.giphy.com/media/w8GeuRSQcIk7u/giphy.gif"
        width="280"
        alt="Anime Girl ♡"/>
 </td>
