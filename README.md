@@ -1,7 +1,6 @@
 <div align="center">
 
-<div class="tenor-gif-embed" data-postid="17388098395276002758" data-share-method="host" data-aspect-ratio="0.648594" data-width="100%"><a href="https://tenor.com/view/nagisa-furukawa-clannad-kyoani-key-kyoto-animation-gif-17388098395276002758">Nagisa Furukawa Clannad GIF</a>from <a href="https://tenor.com/search/nagisa+furukawa-gifs">Nagisa Furukawa GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-
+<img src="https://tenor.com/view/nagisa-furukawa-clannad-kyoani-key-kyoto-animation-gif-17388098395276002758" width="500" alt="Anime Neko Girl GIF"/>
 
 # DeadLain Browser
 
