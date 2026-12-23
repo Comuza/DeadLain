@@ -59,10 +59,10 @@ Toda la barra de navegación se concentra en una elegante cápsula flotante de c
 ### 2. Gestión Hexagonal de Pestañas
 Controla tus sesiones a través de una impresionante cuadrícula hexagonal con estilo glassmorphism, transiciones aceleradas por hardware, modo de pantalla dividida multitarea y suspensión automática de pestañas inactivas.
 
-### 3. Privacidad Absoluta (Cero Telemetría)
+### 3. Privacidad Absoluta
 Cada ping en segundo plano, cada resolvedor DNS predictivo, cada registro analítico y cada módulo de reporte de errores ha sido eliminado permanentemente del código fuente. Tu navegación permanece 100% privada y local.
 
-### 4. Motor Anti-Publicidad de Cero Latencia
+### 4. Motor Kori (Anti-Publicidad)
 Pensado especialmente para portales de streaming y anime, DeadLain incorpora un bloqueador basado en tablas hash de acceso directo que elimina popunders, redirecciones y scripts maliciosos al instante, sin romper los reproductores de video ni los assets locales.
 
 ---
