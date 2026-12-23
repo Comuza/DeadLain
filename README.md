@@ -49,39 +49,19 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
         ┌──────────────────────────────────────────────────────┐
         │  02. BLOQUEO INSTANTÁNEO                        ◈    │
         ├──────────────────────────────────────────────────────┤
-        │  Cero latencia en anuncios                           │
+        │  Sistema Kori                                        │
         │  └─ Tabla hash abierta y nativa para filtrar dominios│
         │     sin crear objetos de texto innecesarios en RAM.  │
         └──────────────────────────────────────────────────────┘
                                       │
                                       ▼
         ┌──────────────────────────────────────────────────────┐
-        │  03. COMODIDAD GESTUAL                          ✧    │
-        ├──────────────────────────────────────────────────────┤
-        │  Control fluido sin esfuerzo                         │
-        │  └─ Gestos de 2 y 4/5 dedos para cambiar pestañas    │
-        │     y abrir el gestor instantáneamente.              │
-        └──────────────────────────────────────────────────────┘
-                                      │
-                                      ▼
-        ┌──────────────────────────────────────────────────────┐
-        │  04. GESTIÓN DE MEMORIA                        ♧    │
+        │  03. GESTIÓN DE MEMORIA                        ♧    │
         ├──────────────────────────────────────────────────────┤
         │  Máximo 2-3 WebViews activas                         │
         │  └─ Hibernación estricta y liberación de caché       │
         │     ante presión de memoria del sistema.             │
         └──────────────────────────────────────────────────────┘
-                                      │
-                                      ▼
-        ┌──────────────────────────────────────────────────────┐
-        │  05. INTERFAZ MÍNIMA                           ♡    │
-        ├──────────────────────────────────────────────────────┤
-        │  Píldora Zero-UI + Gestor Hexagonal                  │
-        │  └─ Vistas nativas Kotlin/XML sin frameworks         │
-        │     pesados ni consumo de batería oculto.            │
-        └──────────────────────────────────────────────────────┘
-                                      │
-                                      ▼
                     ╔══════════════════════════════════════╗
                     ║    LESS BLOAT. MORE PERFORMANCE.     ║
                     ║             DEADLAIN ♡              ║
