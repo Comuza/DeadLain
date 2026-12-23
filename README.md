@@ -99,7 +99,7 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="https://media3.giphy.com/media/ID/giphy.gif"
+  <img src="https://giphy.com/gifs/neko-w8GeuRSQcIk7u"
        width="280"
        alt="Anime Girl ♡"/>
 </td>
