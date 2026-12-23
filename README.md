@@ -23,9 +23,9 @@ La filosofia va sobre el máximo rendimiento, mínima carga y una experiencia ab
 
 Construido íntegramente con Kotlin + Android Native Views (XML), sin depender de frameworks pesados como Jetpack Compose. todo esta hecho para que sea rápido, fluido y natural.
 
-Just pure performance. ♡
+*Just pure performance. ♡*
 
--# ୨୧ DeadLain isn't just another browser ୨୧ 
+*୨୧ DeadLain isn't just another browser ୨୧ *
 
 ```
        [ Gestor Táctil ]
