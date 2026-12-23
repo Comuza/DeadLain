@@ -44,8 +44,8 @@
 | **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinamico | Dinamico | Dinamico |
 | **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta |
 | **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado |
-| **Fluidez de Interfaz** | **Zero-UI / 60 FPS** | Motor Pesado | Capa Gaming Adicional | Interfaz Chromium Completa|
-| **Velocidad de Arranque en Frío**| **Instantáneo (~90ms)** | ~550ms | ~700ms | ~700ms |
+| **Fluidez de Interfaz** | **Zero-UI / 60 FPS** | Interfaz Chromium Personalizada | Interfaz Chromium Personalizada | Interfaz Chromium Completa|
+| **Velocidad de Arranque en Frío**| **~250 – 350 ms** | ~550ms | ~700ms | ~700ms |
 
 ---
 
