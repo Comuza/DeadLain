@@ -32,8 +32,8 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 
 <pre>
                     ╔══════════════════════════════════════╗
-                    ║          DEADLAIN BROWSER             ║
-                    ║       SYSTEM ARCHITECTURE ୨୧          ║
+                    ║          DEADLAIN BROWSER            ║
+                    ║       SYSTEM ARCHITECTURE ୨୧         ║
                     ╚══════════════════════════════════════╝
                                       │
                                       ▼
