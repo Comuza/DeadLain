@@ -71,23 +71,21 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 Toda la barra de navegación se concentra en una elegante cápsula flotante de cristal líquido. Al hacer scroll hacia abajo, el contenido web se expande automáticamente a pantalla completa sin saltos de diseño ni barras negras inferiores.
 
 ### 2. Gestión Hexagonal de Pestañas
-Controla tus sesiones a través de una impresionante cuadrícula hexagonal con estilo glassmorphism, transiciones aceleradas por hardware, modo de pantalla dividida multitarea y suspensión automática de pestañas inactivas.
+Controla tus sesiones a través de una impresionante cuadrícula hexagonal con estilo *glassmorphism*, transiciones aceleradas por hardware, modo de pantalla dividida multitarea y suspensión automática de pestañas inactivas.
 
 ### 3. Privacidad Absoluta
 Cada ping en segundo plano, cada resolvedor DNS predictivo, cada registro analítico y cada módulo de reporte de errores ha sido eliminado permanentemente del código fuente. Tu navegación permanece 100% privada y local.
 
-### 4. Motor Kori (Anti-Publicidad)
-Pensado especialmente para portales de streaming y anime, DeadLain incorpora un bloqueador basado en tablas hash de acceso directo que elimina popunders, redirecciones y scripts maliciosos al instante, sin romper los reproductores de video ni los assets locales.
+### 4. Filtro Kori (Motor Anti-Publicidad *Zero-Allocation*)
+Pensado especialmente para portales de streaming y anime, **Kori** (`TrackerBlocker`) elimina *popunders*, redirecciones y scripts maliciosos al instante sin romper los reproductores de video. A diferencia de los bloqueadores tradicionales, está construido en Kotlin sobre una **tabla hash abierta con sondeo lineal (*open-addressing*)** que opera en microsegundos sin activar el *Garbage Collector* (GC):
 
-### 5. Filtro Kori (Motor *Zero-Allocation* en Kotlin)
+* **Cero asignaciones en RAM (*Zero-Allocation*):** Evita métodos costosos como `substring()`, `split()` o `replace()`, evaluando las URLs mediante punteros de índice (`start` y `end`) sin instanciar nuevos objetos `String`.
+* **Hashing polinómico directo (`hashRange`):** Calcula el hash matemático (`31 * h + char`) leyendo el rango de caracteres del dominio para ubicar su dirección en memoria al instante.
+* **Resolución inteligente de sufijos (`containsSuffix`):** Recorre los puntos del dominio (`https://ejemplo.com` ➔ `ejemplo.com`) para interceptar rastreadores y subdominios publicitarios al vuelo antes de que lleguen a renderizarse.
 
-A diferencia de los bloqueadores convencionales que saturan la memoria creando miles de objetos temporales, **Kori** (`TrackerBlocker`) está construido sobre una **tabla hash abierta con sondeo lineal (*open-addressing hash table*)** diseñada para operar en microsegundos sin activar el *Garbage Collector* (GC):
+### 5. Control Estricto de Memoria (Máx. 2–3 WebViews Activas)
+En lugar de permitir que las pestañas en segundo plano devoren gigabytes de RAM, DeadLain limita las instancias activas del motor web a un máximo de 2 o 3 sesiones simultáneas, congelando el resto para garantizar que la huella en memoria se mantenga siempre alrededor de los ~180 MB.
 
-Lo mejor que ofrece el motor kari es: 
-
-* **Cero asignaciones en RAM (*Zero-Allocation*):** Evita por completo métodos costosos como `substring()`, `split()` o `replace()`. Evalúa las URLs directamente sobre la cadena original mediante punteros de índice (`start` y `end`), sin instanciar un solo `String` nuevo por petición.
-* **Hashing polinómico directo (`hashRange`):** Calcula el hash matemático (`31 * h + char`) leyendo directamente el rango de caracteres del dominio para obtener su dirección en memoria al instante.
-* **Resolución inteligente de sufijos (`containsSuffix`):** Recorre los puntos del dominio de izquierda a derecha (`https://ejemplo.com` ➔ `ejemplo.com`) para interceptar subdominios de rastreo y *popunders* al vuelo antes de que lleguen a renderizarse.
 
 
 ---
