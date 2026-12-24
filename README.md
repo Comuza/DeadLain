@@ -84,7 +84,7 @@ Construido íntegramente con Kotlin + Android Native Views (XML), sin depender d
 
 | Métrica / Característica | DeadLain Browser | Brave Mobile | Opera GX Mobile | Google Chrome | Diferencia y Ganancia Real |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Consumo de RAM en Reposo** | **~180 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB | **-80 a -150 MB** *(~31% – 45% menos RAM)* |
+| **Consumo de RAM en Reposo** | **~200 MB** | ~240 – 320 MB | ~280 – 380 MB | ~220 – 300 MB | **-80 a -150 MB** *(~9% – 47% menos RAM)* |
 | **Límite de Pestañas Activas** | **Máx. 2-3 Vivas** | Dinámico | Dinámico | Dinámico | **Control estricto** *(Evita saturación en 2do plano)* |
 | **Telemetría y Rastreadores** | **0% (Purgado total)** | Mínimo | Alta | Alta | **-100% rastreo** *(Cero conexiones externas)* |
 | **Bloqueo de Anuncios y Popunders**| **Filtro Kori Instantáneo** | Nativo y agresivo | Bloqueo Básico | Muy limitado | **Cero latencia** *(Sin sobrecarga de listas pesadas)* |
